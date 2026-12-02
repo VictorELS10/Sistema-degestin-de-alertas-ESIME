@@ -1,0 +1,580 @@
+﻿
+@{
+    ViewData["Title"] = "Vista Móvil";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <style> 
+
+
+
+        /* NAVBAR ***************************************************************** */
+        .textonavbar {
+            position: fixed; /* queda pegado en la pantalla */
+
+            top: .5cm; /* distancia desde arriba */
+            left: 1.5cm; /* centrado horizontal */
+
+            color: white; /* texto en blanco */
+            font-size: 10px; /* tamaño modificable */
+            font-weight: bold;
+            z-index: 600; /* por encima del overlay */
+        }
+
+
+
+        /* Contenedor del buscador */
+        .search-container {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem; /* separación entre input y botón */
+
+            position: absolute; /* permite moverlo con top, bottom, left, right */
+            top: -8px; /* distancia desde arriba */
+            right: -160px;
+        }
+
+        /* Caja de búsqueda transparente y pequeña */
+        .search-box {
+            padding: 0.25rem 0.5rem; /* pequeño padding */
+            font-size: 0.9rem; /* tamaño pequeño */
+            border: 1px solid rgba(255, 255, 255, 0.5); /* borde semitransparente */
+            border-radius: 0.25rem; /* bordes redondeados */
+            background-color: rgba(255, 255, 255, 0.1); /* fondo transparente */
+            color: white; /* texto blanco */
+            width: 90px; /* ancho pequeño */
+            transition: all 0.2s ease-in-out;
+        }
+
+            /* Al enfocarse, el borde se ilumina un poco */
+            .search-box:focus {
+                outline: none;
+                border-color: #ffffff;
+                background-color: rgba(255, 255, 255, 0.2);
+            }
+
+        /* Botón de buscar pequeño y transparente */
+        .search-btn {
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+            color: white;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+        }
+
+            .search-btn:hover {
+                background-color: rgba(255, 255, 255, 0.2);
+                border-color: #ffffff;
+            }
+
+        /* NAVBAR ***************************************************************** */
+
+
+
+
+        /* barra superior */
+        .barrasuperior {
+            position: relative; /* Para poder moverlo con top/left */
+            width: 370px; /* Ancho modificable */
+            height: 50px; /* Alto modificable */
+            background-color: #E8E8E8; /* Color modificable */
+            z-index: 10; /* Nivel de superposición */
+            top: -30px; /* Ajusta verticalmente */
+            left: -12px; /* Ajusta horizontalmente */
+        }
+
+        .logoipn {
+            width: 10%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 10px; /* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+        .logoesime {
+            width: 10%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 10px; /* distancia desde el borde superior */
+            left: 150px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+        .texto-barra-superior {
+            position: absolute;
+            top: 15px; /* distancia desde arriba */
+            left: 30px; /* centrado horizontal */
+
+            color: black; /* texto en blanco */
+            font-size: 10px; /* tamaño modificable */
+            font-weight: bold;
+            z-index: 3; /* por encima del overlay */
+        }
+
+        .texto-barra-superior2 {
+            position: absolute;
+            top: 30px; /* distancia desde arriba */
+            left: 43px; /* centrado horizontal */
+
+            color: black; /* texto en blanco */
+            font-size: 6px; /* tamaño modificable */
+            font-weight: bold;
+            z-index: 3; /* por encima del overlay */
+        }
+
+        .texto-barra-superior3 {
+            position: absolute;
+            top: 15px; /* distancia desde arriba */
+            left: 230px; /* centrado horizontal */
+
+            color: black; /* texto en blanco */
+            font-size: 8px; /* tamaño modificable */
+            font-weight: bold;
+            z-index: 3; /* por encima del overlay */
+        }
+
+        .texto-barra-superior4 {
+            position: absolute;
+            top: 28px; /* distancia desde arriba */
+            left: 250px; /* centrado horizontal */
+
+            color: black; /* texto en blanco */
+            font-size: 6px; /* tamaño modificable */
+            font-weight: bold;
+            z-index: 3; /* por encima del overlay */
+        }
+
+
+
+
+
+
+
+
+
+
+
+        .contenedor-superior {
+            position: relative; /* Para poder moverlo con top/left */
+            width: 370px; /* Ancho modificable */
+            height: 610px; /* Alto modificable */
+            background-color: #4C0025; /* Color modificable */
+            z-index: 10; /* Nivel de superposición */
+            top: -30px; /* Ajusta verticalmente */
+            left: -12px; /* Ajusta horizontalmente */
+        }
+
+        .imagenprincipal {
+            width: 100%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 0px; /* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+        .contenedor-superior::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 102%;
+            background: rgba(0,0,0,0.6); /* vidrio negro */
+            z-index: 2; /* encima de la imagen */
+        }
+
+
+
+
+        .welcome {
+            position: absolute; /* para moverlo dentro del recuadro */
+            top: 1cm;
+            left: 1cm;
+            width: 8cm; /* ancho del recuadro del texto */
+            height: 11cm; /* alto del recuadro del texto */
+
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            color: white;
+            background: none; /* sin fondo */
+            border: none; /* borde para ver límites */
+            padding: 5px; /* espacio interno */
+            overflow: auto; /* agrega scroll si el texto es más grande que el recuadro */
+            z-index: 5;
+        }
+
+
+
+
+        
+
+
+
+
+
+
+        .btn-vino {
+            position: relative; /* permite mover el botón con top y left */
+            top: -4cm; /* ajusta la posición vertical */
+            left: 5cm; /* ajusta la posición horizontal */
+            background-color: #6f0133;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 50;
+        }
+
+            .btn-vino:hover {
+                background-color: #58b12b; /* tono más oscuro al pasar el mouse */
+            }
+
+
+
+
+
+
+
+        .contenedor-intermedio {
+            position: relative; /* Para poder moverlo con top/left */
+            width: 370px; /* Ancho modificable */
+            height: 610px; /* Alto modificable */
+            background-color: white; /* Color modificable */
+            z-index: 10; /* Nivel de superposición */
+            top: 0px; /* Ajusta verticalmente */
+            left: -12px; /* Ajusta horizontalmente */
+        }
+
+        .imagenintermedio {
+            width: 100%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 0px; /* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+        .imagenintermedio1 {
+            width: 100%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 0px; /* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+        .imagenintermedio2 {
+            width: 100%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 0px; /* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .contenedor-final {
+            position: relative; /* Para poder moverlo con top/left */
+            width: 370px; /* Ancho modificable */
+            height: 275px; /* Alto modificable */
+            background-color:blue; /* Color modificable */
+            z-index: 10; /* Nivel de superposición */
+            top: 4.1cm; /* Ajusta verticalmente */
+            left: -12px; /* Ajusta horizontalmente */
+        }
+
+
+
+        .imagenfooter1 {
+            width: 20%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 160px; /* distancia desde el borde superior */
+            left: 30px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 10; /* debajo del overlay */
+        }
+
+        .imagenfooter2 {
+            width: 30%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 160px; /* distancia desde el borde superior */
+            left: 100px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 10; /* debajo del overlay */
+        }
+
+        .imagenfooter {
+            width: 100%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: -2cm;/* distancia desde el borde superior */
+            left: 0px; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+            z-index: 1; /* debajo del overlay */
+        }
+
+
+        .btn-vino-intermedio {
+            position: absolute;
+            bottom: 57px; /* separa el botón del borde inferior */
+            left: 65%;
+            transform: translateX(-50%);
+            background-color: #6f0133; /* vino */
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 12px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 20;
+        }
+
+            .btn-vino-intermedio:hover {
+                background-color: #58012a; /* tono más oscuro al pasar el mouse */
+            }
+
+
+        .footer-movil {
+            position: relative;
+            width: 370px;
+            background-color: #6f0133; /* color vino */
+            color: white;
+            text-align: center;
+            padding: 15px 10px 0 10px;
+            left: -12px;
+            top: 4.1cm;
+            border-top: 3px solid black;
+            border-bottom: 3px solid black;
+        }
+
+        .footer-texto p {
+            margin: 3px 0;
+            font-size: 11px;
+            font-weight: bold;
+        }
+
+        .footer-logos {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .footer-logo {
+            width: 18%;
+            height: auto;
+        }
+
+        .footer-redes {
+            width: 28%;
+            height: auto;
+        }
+
+        .footer-creditos {
+            margin-top: 10px;
+            font-size: 9px;
+            color: #f0f0f0;
+        }
+
+        .footer-marco {
+            width: 105%;
+            height: 60px; /* altura del marco */
+            background-image: url('/images/marco.png');
+            background-repeat: repeat-x; /* se repite horizontalmente */
+            background-position: bottom;
+            margin-left: -10px; /* mueve el marco un poco a la izquierda */
+            margin-top: 40px; /* baja el marco un poco más */
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR************************************************* -->
+        <div class="textonavbar">
+        @if (User.Identity.IsAuthenticated)
+        {
+            <text>
+                    &nbsp; @User.Identity.Name <br>
+                
+                </text>
+        }
+
+            <!-- Cuadro de búsqueda -->
+            <div class="search-container">
+                <input type="text" class="search-box" placeholder="Buscar...">
+                <button class="search-btn"><i class="bi bi-search"></i></button>
+            </div>
+
+    </div>
+    <!-- NAVBAR************************************************* -->
+  
+
+
+    <div class="barrasuperior">
+        <img src="/images/ipnlogo.png" alt="Descripción1" class="logoipn">
+        <img src="/images/esimelogo.png" alt="Descripción2" class="logoesime">
+       
+        <div class="texto-barra-superior">
+            Instituto Politécnico Nacional 
+        </div>
+        <div class="texto-barra-superior2">
+            "La técnica al sevicio de la patria"
+        </div>
+        <div class="texto-barra-superior3">
+            Escuela Superior de Ingeniería 
+        </div>
+        <div class="texto-barra-superior4">
+            "Mecánica y Eléctrica"
+        </div>
+
+
+
+
+
+
+     </div>
+
+
+
+
+
+
+    <div class="contenedor-superior">
+        <img src="/images/movilesime.jpg" alt="Descripción3" class="imagenprincipal">
+        <div class="texto-superior">
+         </div>
+
+
+  
+       
+
+     
+
+
+        <div class="welcome">
+            <h2>Bienvenido al Sistema de Gestión de Alertas de EZIME Zacatenco</h2>
+            <p>  </p>
+            <p>Este sistema te permite reportar posibles situaciones de riesgo en las áreas médica, jurídica o de protección civil.</p>
+            <p>Aquí podrás visualizar cualquier situación hecha por la comunidad en el apartado principal.</p>
+            <p>Selecciona el área correspondiente y registra tu alerta de forma rápida y sencilla.</p>
+            <p><em>Gracias por contribuir a un entorno más seguro para todos.</em></p>
+
+        </div>
+
+
+        <button class="btn-vino" onclick="window.location.href='/Home/Principal'">
+            Ver Publicaciones >>
+        </button>
+
+
+
+    </div>
+
+
+    <div class="contenedor-intermedio">
+        <img src="/images/3 areas vino def.png" alt="Descripción4" class="imagenintermedio">
+         <img src="/images/intermovil1.jpg" alt="Descripción4" class="imagenintermedio1">
+        <img src="/images/intermovil2.jpg" alt="Descripción4" class="imagenintermedio2">
+
+        <!-- Botón dentro del contenedor intermedio 2 -->
+<button class="btn-vino-intermedio" onclick="window.location.href='@Url.Action("Privacy", "Home")'">
+    Haz click aquí
+</button>
+
+
+    </div>
+    <!-- 🔹 INICIO DEL NUEVO FOOTER -->
+    <footer class="footer-movil">
+        <div class="footer-contenido">
+            <div class="footer-texto">
+                <p><strong>Sistema de Gestión de Alertas</strong></p>
+                <p>ESIME Zacatenco</p>
+                <p>Instituto Politécnico Nacional</p>
+            </div>
+
+            <div class="footer-logos">
+                <img src="/images/esimelogo.png" alt="ESIME" class="footer-logo">
+                
+            </div>
+
+            <div class="footer-creditos">
+                <p>© 2025 Todos los derechos reservados</p>
+            </div>
+        </div>
+        <div class="footer-marco"></div>
+    </footer>
+    <!-- 🔹 FIN DEL NUEVO FOOTER -->
+
+
+
+
+    
+    <script> // script de la busqueda del cuadro de texto
+        document.querySelector('.search-btn').addEventListener('click', function (e) {
+            e.preventDefault(); // evita que se recargue la página
+            const term = document.querySelector('.search-box').value.trim().toLowerCase();
+
+            if (term === "") return; // si está vacío, no hace nada
+
+            // Limpia búsquedas anteriores
+            window.find("");
+
+            // Busca la palabra dentro del texto de la página
+            const found = window.find(term);
+
+            if (!found) {
+                alert("No se encontró coincidencia en la página.");
+            }
+        });
+
+        // Permitir buscar al presionar Enter
+        document.querySelector('.search-box').addEventListener('keydown', function (e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                document.querySelector('.search-btn').click();
+            }
+        });
+    </script>
+
+  
+
+</body>
+</html>

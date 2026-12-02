@@ -1,0 +1,70 @@
+﻿@model List<ContactoModel>
+@{
+    ViewData["Title"] = "Mis Alertas (Propio)";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card">
+    <div class="card-header">
+        Mis Alertas (solo las que tienen mi correo)
+    </div>
+    <div class="card-body">
+
+        @if (ViewBag.Mensaje != null)
+        {
+            <div class="alert alert-info">@ViewBag.Mensaje</div>
+        }
+
+        @if (Model != null && Model.Any())
+        {
+            <div class="table-responsive">
+
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Telefono</th>
+                        <th>Correo</th>
+
+                        <!-- NUEVOS CAMPOS -->
+                        <th>Título Incidente</th>
+                        <th>Descripción</th>
+                        <th>Lugar</th>
+                        <th>Fecha</th>
+                        <th>Evidencia</th>
+                        <!-- FIN NUEVOS CAMPOS -->
+
+
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Nombre</td>
+                            <td>@item.Telefono</td>
+                            <td>@item.Correo</td>
+
+                            <!-- NUEVOS CAMPOS -->
+                            <td>@item.TituloIncidente</td>
+                            <td>@item.Descripcion</td>
+                            <td>@item.Lugar</td>
+                            <td>@item.Fecha.ToString("yyyy-MM-dd")</td>
+                            <td>@item.Evidencia</td>
+                            <!-- FIN NUEVOS CAMPOS -->
+
+                        </tr>
+
+
+                    }
+                </tbody>
+            </table>
+
+            </div>
+        }
+        else
+        {
+            <div class="alert alert-warning">No hay registros para mostrar.</div>
+        }
+    </div>
+</div>

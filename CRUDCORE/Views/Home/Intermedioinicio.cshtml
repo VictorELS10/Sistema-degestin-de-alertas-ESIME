@@ -1,0 +1,25 @@
+﻿@{
+    ViewData["Title"] = "Página principal";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <script>
+        // Detectar ancho de pantalla
+        if (window.innerWidth < 768) {
+            // Redirige a la vista para móviles
+            window.location.href = '/Home/Inicio2movil';
+        } else {
+            // Redirige a la vista para PC
+            window.location.href = '/Home/Inicio2';
+        }
+    </script>
+</head>
+<body>
+    <p>Cargando...</p>
+</body>
+</html>

@@ -1,0 +1,143 @@
+﻿@model CRUDCORE.Models.Usuario
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Crear Cuenta</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+
+    <style>
+        /* 🔥 Contenedor de fondo */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: grid;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .fondo {
+            position: relative;
+            top: 0;
+            grid-area: 1 / 1 / 2 / 2;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: 0;
+        }
+
+        /* 🔥 Overlay encima del fondo */
+        body::before {
+            content: "";
+            grid-area: 1 / 1 / 2 / 2;
+            background: rgba(0, 0, 0, 0.3);
+            z-index: 1;
+            position: relative;
+        }
+
+        /* 🔥 Contenido principal */
+        .container {
+            grid-area: 1 / 1 / 2 / 2;
+            z-index: 2;
+            position: relative;
+        }
+
+        /* 🔥 Card translúcido */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            color: white;
+        }
+
+        .card-header {
+            background: rgba(0, 0, 0, 0.4);
+            color: #fff;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            text-align: center;
+        }
+
+        .form-control {
+            background: rgba(255, 255, 255, 0.2);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #fff;
+        }
+
+            .form-control::placeholder {
+                color: rgba(255, 255, 255, 0.7);
+            }
+
+        .btn-primary {
+            background-color: #4C0025;
+            border-color: #4C0025;
+        }
+
+            .btn-primary:hover {
+                background-color: #4C0025;
+                border-color: #4C0025;
+            }
+
+        form a {
+            color: #4C0025;
+            text-decoration: underline;
+        }
+
+            form a:hover {
+                color: #4C0025;
+            }
+
+
+    </style>
+</head>
+<body>
+    <!-- Imagen de fondo -->
+    <img src="~/images/prueba555.jpg" alt="Fondo de registro" class="fondo">
+
+    <div class="container mt-5 pt-5">
+        <div class="row justify-content-center">
+            <div class="col-12 col-xl-4 col-md-6">
+                <div class="card">
+                    <div class="card-header">
+                        Crear Cuenta
+                    </div>
+                    <div class="card-body">
+                        <form asp-controller="Inicio" asp-action="Registrarse" method="post">
+                            <input class="form-control mb-3" type="text" placeholder="Nombre Completo" asp-for="NombreUsuario" required />
+                            <input class="form-control mb-3" type="text" placeholder="Correo" asp-for="Correo" required />
+                            <input class="form-control mb-3" type="password" placeholder="Contraseña" asp-for="Clave" required />
+
+                            <div class="d-grid gap-2 mb-3">
+                                <button class="btn btn-primary" type="submit">Continuar</button>
+                            </div>
+
+                            @if (TempData["MensajeExito"] != null)
+                            {
+                                <div class="alert alert-success" role="alert">
+                                    @TempData["MensajeExito"]
+                                </div>
+                            }
+                            @if (TempData["MensajeError"] != null)
+                            {
+                                <!-- 🔹🔹 INICIO - Sección para mostrar mensaje de correo repetido 🔹🔹 -->
+                                <div class="alert alert-danger" role="alert">
+                                    @TempData["MensajeError"]
+                                </div>
+                                <!-- 🔹🔹 FIN - Sección para mostrar mensaje de correo repetido 🔹🔹 -->
+                            }
+                            ¿Ya tienes una cuenta? <a href="@Url.Action("IniciarSesion","Inicio")"> Iniciar Sesión</a>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

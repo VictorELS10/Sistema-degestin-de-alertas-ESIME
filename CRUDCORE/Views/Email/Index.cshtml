@@ -1,0 +1,424 @@
+﻿@model CRUDCORE.Models.EmailViewModel
+
+@{
+    ViewData["Title"] = "Enviar Correo";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"] - Sistema de Alertas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        :root {
+            --color-principal: #6F0133;
+            --color-blanco: #ffffff;
+            --color-fondo: #f5f5f5;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--color-fondo);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        /* --- BARRA SUPERIOR --- */
+        .barrasuperior {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: var(--color-principal);
+            color: white;
+            padding: 10px 20px;
+            flex-wrap: wrap;
+        }
+
+        .logos {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+            .logos img {
+                height: 45px;
+                width: auto;
+            }
+
+        .textos-barra {
+            line-height: 1.2;
+        }
+
+            .textos-barra h1 {
+                font-size: 16px;
+                margin: 0;
+                font-weight: bold;
+            }
+
+            .textos-barra p {
+                font-size: 12px;
+                margin: 0;
+            }
+
+        .usuario-busqueda {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 5px;
+        }
+
+        .usuario {
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .search-container {
+            position: relative;
+        }
+
+        .search-box {
+            padding: 6px 28px 6px 10px;
+            border-radius: 20px;
+            border: none;
+            outline: none;
+        }
+
+        .search-btn {
+            position: absolute;
+            right: 8px;
+            top: 4px;
+            background: none;
+            border: none;
+            color: var(--color-principal);
+            cursor: pointer;
+        }
+
+
+
+        /* 🔹 Estilo de la introducción */
+        .intro-correo {
+            max-width: 650px;
+            margin: 15px auto -5px auto;
+            background-color: #6f0133;
+            color: #fff;
+            border-radius: 12px;
+            padding: 18px 20px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            line-height: 1.6;
+        }
+
+            .intro-correo h3 {
+                font-size: 1.3em;
+                font-weight: bold;
+                margin-bottom: 10px;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+            }
+
+            .intro-correo p {
+                font-size: 0.95em;
+                margin-bottom: 10px;
+            }
+
+            .intro-correo ul {
+                list-style: none;
+                padding: 0;
+                margin: 0;
+                font-size: 0.9em;
+            }
+
+            .intro-correo li {
+                margin: 5px 0;
+            }
+
+            .intro-correo strong {
+                color: #ffe6f0;
+            }
+
+
+
+
+        /* --- CONTENEDOR DE CORREO --- */
+        .correo-container {
+            max-width: 600px;
+            margin: 30px auto;
+            background-color: var(--color-principal);
+            color: var(--color-blanco);
+            border-radius: 15px;
+            padding: 30px 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .correo-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+            .correo-header i {
+                font-size: 3em;
+                margin-bottom: 10px;
+            }
+
+            .correo-header h2 {
+                margin: 0;
+                font-size: 1.8em;
+                font-weight: bold;
+            }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .form-group {
+            background-color: rgba(255, 255, 255, 0.15);
+            padding: 15px;
+            border-radius: 10px;
+            transition: background-color 0.3s ease;
+        }
+
+            .form-group:hover {
+                background-color: rgba(255, 255, 255, 0.25);
+            }
+
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1em;
+            outline: none;
+        }
+
+        input, textarea {
+            background-color: #fff;
+            color: var(--color-principal);
+        }
+
+        textarea {
+            resize: vertical;
+            height: 120px;
+        }
+
+        button {
+            background-color: var(--color-blanco);
+            color: var(--color-principal);
+            border: none;
+            padding: 12px;
+            border-radius: 10px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+            button:hover {
+                background-color: #e0e0e0;
+                transform: scale(1.03);
+            }
+
+        .alert {
+            text-align: center;
+            margin-top: 20px;
+            background-color: #fff;
+            color: var(--color-principal);
+            font-weight: bold;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        /* Íconos dentro de los campos */
+        .input-icon {
+            display: flex;
+            align-items: center;
+            background-color: #fff;
+            color: var(--color-principal);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+            .input-icon i {
+                background-color: var(--color-principal);
+                color: #fff;
+                padding: 10px;
+                font-size: 1.1em;
+            }
+
+            .input-icon input,
+            .input-icon textarea {
+                border: none;
+                flex: 1;
+                padding: 10px;
+                font-size: 1em;
+                outline: none;
+            }
+
+        .footer-text {
+            text-align: center;
+            margin-top: 25px;
+            font-size: 0.85em;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* --- RESPONSIVE --- */
+        @@media (max-width: 768px) {
+            .barrasuperior
+
+        {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .logos {
+            flex-direction: column;
+        }
+
+            .logos img {
+                height: 40px;
+            }
+
+        .usuario-busqueda {
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .correo-container {
+            margin: 20px;
+            padding: 20px;
+        }
+
+        .correo-header h2 {
+            font-size: 1.5em;
+        }
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra superior -->
+    <div class="barrasuperior">
+        <div class="logos">
+            <img src="/images/ipnlogo.png" alt="IPN">
+            <div class="textos-barra">
+                <h1>Instituto Politécnico Nacional</h1>
+                <p>ESIME Zacatenco</p>
+            </div>
+            <img src="/images/esimelogo.png" alt="ESIME">
+        </div>
+
+        <div class="usuario-busqueda">
+            <div class="usuario"><i class="fas fa-user"></i> @User.Identity?.Name</div>
+          
+        </div>
+    </div>
+
+    <!-- 🔹 Inicio - Introducción para enviar correos -->
+    <div class="intro-correo">
+        <h3>Comunicación directa con las áreas</h3>
+        <p>
+            Aquí podrás escribir correos personales a las respectivas áreas, para mensajes especiales o
+            situaciones que no deseas publicar.
+            <br>
+            Los correos son:
+        </p>
+        <ul>
+            <li><strong>Protección Civil:</strong> adm.pcivil.esimez@gmail.com</li>
+            <li><strong>Médico:</strong> adm.medico.esimez@gmail.com</li>
+            <li><strong>Jurídico:</strong> adm.juridico.esimez@gmail.com</li>
+        </ul>
+    </div>
+    <!-- 🔹 Fin - Introducción para enviar correos -->
+
+
+
+
+
+    <!-- Contenedor principal -->
+    <div class="correo-container">
+        <div class="correo-header">
+            <i class="fas fa-envelope-circle-check"></i>
+            <h2>Enviar Correo</h2>
+            <hr style="border: 0; height: 3px; background-color: #fff; width: 100px; margin: 10px auto;">
+        </div>
+
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="alert mt-3" style="color:red; background-color:#ffe6e6;">
+                <i class="fas fa-exclamation-circle"></i> @ViewBag.Error
+            </div>
+        }
+
+
+
+        <form asp-action="Index" method="post">
+            <div class="form-group">
+                <label><i class="fas fa-user"></i> Para:</label>
+                <div class="input-icon">
+                    <i class="fas fa-at"></i>
+                    <input asp-for="To" placeholder="correo@ejemplo.com" />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label> Asunto:</label>
+                <div class="input-icon">
+                    <i class="fas fa-pen"></i>
+                    <input asp-for="Subject" placeholder="Escribe el asunto aquí..." />
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label><i class="fas fa-comment-dots"></i> Mensaje:</label>
+                <div class="input-icon" style="align-items: start;">
+                    <i class="fas fa-file-alt"></i>
+                    <textarea asp-for="Body" placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+            </div>
+
+            <button type="submit"><i class="fas fa-paper-plane"></i> Enviar Correo</button>
+        </form>
+
+        @if (ViewBag.Message != null)
+        {
+            <div class="alert mt-3"><i class="fas fa-check-circle"></i> @ViewBag.Message</div>
+        }
+
+        <div class="footer-text">
+            <p><i class="fas fa-lock"></i> Los correos enviados serán tratados de manera confidencial.</p>
+        </div>
+    </div>
+
+    <script>
+        // Esperar 3 segundos y luego ocultar el mensaje
+        setTimeout(function() {
+            var alert = document.querySelector('.alert');
+            if(alert){
+                alert.style.display = 'none';
+            }
+        }, 3000); // 3000 milisegundos = 3 segundos
+    </script>
+
+
+
+
+</body>
+</html>

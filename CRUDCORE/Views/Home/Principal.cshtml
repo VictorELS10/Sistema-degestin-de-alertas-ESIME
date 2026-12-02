@@ -1,0 +1,130 @@
+﻿@model List<ContactoModel>
+@{
+    ViewData["Title"] = "Principal";
+}
+
+<style>
+
+
+
+    html {
+        scroll-behavior: smooth; /* scroll suave global */
+    }
+
+    .alert-section {
+        transition: transform 0.5s ease, opacity 0.5s ease; /* animación */
+    }
+    /* Imagen de fondo */
+    body {
+        background-image: url('/images/esimez.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+        z-index: -1;
+        margin: 0;
+    }
+
+    /* Estilo de cada sección */
+    .alert-section {
+        height: 100vh; /* ocupa toda la pantalla */
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background-color: rgba(255, 255, 255, 0.25);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+        .alert-section h2 {
+            margin: 0 0 15px 0;
+            font-size: 2rem;
+            color: #333;
+        }
+
+        .alert-section p {
+            margin: 5px 0;
+            font-size: 1.1rem;
+            color: #222;
+            text-align: center;
+        }
+
+        .alert-section img {
+            max-width: 80%;
+            max-height: 50%;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+ 
+
+</style>
+
+<!-- 🔹 Título principal de las publicaciones -->
+
+
+
+<form asp-action="Principal" asp-controller="Home" method="get" class="mb-3 d-flex">
+    <input type="text" name="search" class="form-control me-2" placeholder="Buscar publicación..." value="@ViewBag.Buscar" />
+    <button type="submit" class="btn btn-secondary">
+        <i class="bi bi-search"></i> Buscar
+    </button>
+</form>
+
+
+
+<div class="alerts-container">
+    @if (Model != null && Model.Any())
+    {
+        <!-- Ordenamos de más reciente a más antigua -->
+        @foreach (var alerta in Model.OrderByDescending(a => a.Fecha))
+        {
+            <section class="alert-section">
+                <h2>@alerta.TituloIncidente</h2>
+                <p><strong>Área:</strong> @alerta.Telefono</p>
+                <p><strong>Descripción:</strong> @alerta.Descripcion</p>
+                <p><strong>Lugar:</strong> @alerta.Lugar</p>
+                <p><strong>Fecha:</strong> @alerta.Fecha.ToString("dd-MM-yyyy HH:mm")</p>
+                <p><strong>Nombre:</strong> @alerta.Nombre</p>
+                <p><strong>Correo:</strong> @alerta.Correo</p>
+                <img src="@Url.Content("~/imagenes/almacenamiento/" + alerta.Evidencia)"
+                     alt="Evidencia" />
+            </section>
+        }
+    }
+    else
+    {
+        <div class="alert alert-info">No hay alertas publicadas.</div>
+    }
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sections = document.querySelectorAll('.alert-section');
+
+            const observer = new IntersectionObserver(entries => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.transform = 'translateY(0)';
+                        entry.target.style.opacity = '1';
+                    } else {
+                        entry.target.style.transform = 'translateY(50px)';
+                        entry.target.style.opacity = '0';
+                    }
+                });
+            }, { threshold: 0.3 });
+
+            sections.forEach(section => {
+                section.style.transform = 'translateY(50px)'; // empieza desplazada
+                section.style.opacity = '0';                // empieza invisible
+                observer.observe(section);
+            });
+        });
+    </script>
+
+</div>

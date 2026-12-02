@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="wwwroot\almacenamiento\**" />
+    <Content Remove="wwwroot\almacenamiento\**" />
+    <EmbeddedResource Remove="wwwroot\almacenamiento\**" />
+    <None Remove="wwwroot\almacenamiento\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\images\Imagen de WhatsApp 2025-11-11 a las 00.11.02_1264346d.jpg" />
+    <Content Remove="wwwroot\images\Imagen de WhatsApp 2025-11-11 a las 00.11.02_4ad201af.jpg" />
+    <Content Remove="wwwroot\images\prueba5.jpg" />
+    <Content Remove="wwwroot\images\prueba55.jpg" />
+    <Content Remove="wwwroot\images\prueba6.jpg" />
+    <Content Remove="wwwroot\images\prueba7.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Razor.RuntimeCompilation" Version="6.0.36" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="6.0.36" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="6.0.36">
+      <PrivateAssets>all</PrivateAssets>
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+    </PackageReference>
+    <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="6.0.18" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="test\" />
+    <Folder Include="wwwroot\imagenes\almacenamiento\" />
+  </ItemGroup>
+
+</Project>

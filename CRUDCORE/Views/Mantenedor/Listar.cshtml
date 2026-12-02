@@ -1,0 +1,202 @@
+﻿@using Microsoft.AspNetCore.Identity
+
+@model List<ContactoModel>
+@{
+    ViewData["Title"] = "Listar";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+
+    /* Imagen de fondo */
+    body {
+        background-image: url('/images/movilesime.jpg'); /* reemplaza con la ruta real */
+        background-size: cover; /* ocupa toda la pantalla */
+        background-position: center; /* centrada */
+        background-repeat: no-repeat; /* no se repite */
+        z-index: -1; /* atrás de todo */
+        position: relative; /* fija en pantalla al hacer scroll */
+    }
+
+
+
+
+
+
+
+    .col-titulo {
+        width: 120px;
+    }
+
+    .col-descripcion {
+        width: 180px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .col-lugar {
+        width: 100px;
+    }
+
+    .col-fecha {
+        width: 90px;
+    }
+
+    .col-nombre {
+        width: 120px;
+    }
+
+
+
+    .col-correo {
+        width: 180px;
+    }
+
+    .col-evidencia {
+        width: 150px;
+    }
+
+
+
+
+
+
+    /* Transparencia estilo "glass" para la tabla */
+    .table {
+        background-color: rgba(255, 255, 255, 0.3); /* fondo blanco translúcido */
+        backdrop-filter: blur(6px); /* efecto difuminado del fondo */
+        -webkit-backdrop-filter: blur(6px); /* compatibilidad con Safari */
+        border-radius: 10px; /* esquinas redondeadas */
+    }
+
+        .table th,
+        .table td {
+            background-color: rgba(255, 255, 255, 0.4); /* un poco más sólido en celdas */
+        }
+
+
+
+
+    /* Transparencia estilo "glass" para la card */
+    .card {
+        background-color: rgba(255, 255, 255, 0.25); /* blanco translúcido */
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        border-radius: 15px;
+        border: 1px solid rgba(255, 255, 255, 0.3); /* borde tenue */
+    }
+
+    /* Para que el header también sea translúcido */
+    .card-header {
+        background-color: rgba(255, 255, 255, 0.35);
+        font-weight: bold;
+    }
+
+
+
+
+</style>
+
+
+
+<form asp-action="Listar" asp-controller="Mantenedor" method="get" class="mb-3 d-flex">
+    <input type="text" name="search" class="form-control me-2" placeholder="Buscar reporte..." value="@ViewBag.Buscar" />
+     <button type="submit" class="btn btn-secondary">
+        <i class="bi bi-search"></i> Buscar
+    </button>
+</form>
+
+
+<div class="card">
+    <div class="card-header">
+        Lista de Reportes
+    </div>
+    <div class="card-body">
+        <a asp-action="Guardar" asp-controller="Mantenedor" class="btn btn-success">
+            <i class="bi bi-plus-circle"></i> Crear Nuevo
+        </a>
+        <hr />
+
+        <!-- Contenedor responsive de Bootstrap -->
+        <div class="table-responsive">
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th class="col-telefono">Área</th>
+                        <th class="col-titulo">Título Incidente</th>
+                        <th class="col-descripcion">Descripción</th>
+                        <th class="col-lugar">Lugar</th>
+                        <th class="col-fecha">Fecha</th>
+                        <th class="col-nombre">Nombre</th>
+                        <th class="col-correo">Correo</th>
+                        <th class="col-evidencia">Evidencia</th>
+
+                   
+
+                        @* Columna nueva SOLO para administradores *@
+                        @if (User.IsInRole("Administrador")
+                        || User.IsInRole("AdministradorMedico")
+                        || User.IsInRole("AdministradorPCivil")
+                        || User.IsInRole("AdministradorJuridico"))
+                        {
+                            <th>Mostrar en Principal</th>
+                        }
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var item in Model)
+                    {
+                        <tr>
+                            <td>@item.Telefono</td>
+                            <td>@item.TituloIncidente</td>
+                            <td>@item.Descripcion</td>
+                            <td>@item.Lugar</td>
+                            <td>@item.Fecha.ToString("dd-MM-yyyy HH:mm")</td>
+                            <td>@item.Nombre</td>
+                            <td>@item.Correo</td>
+                            <td>
+                                <img src="@Url.Content("~/imagenes/almacenamiento/" + item.Evidencia)"
+                                     alt="Evidencia"
+                                     style="width:auto; height:auto; max-width:100%; max-height:100%;" />
+                            </td>
+
+
+
+
+
+                            <td>
+                                <a asp-action="Editar" asp-controller="Mantenedor" class="btn btn-primary btn-sm" asp-route-IdContacto="@item.IdContacto">
+                                    <i class="bi bi-pencil-square"></i> Editar
+                                </a>
+                                @if (User.IsInRole("Administrador"))
+                                {
+                                    <a asp-action="Eliminar" asp-controller="Mantenedor" class="btn btn-danger btn-sm" asp-route-IdContacto="@item.IdContacto">
+                                        <i class="bi bi-trash"></i> Eliminar
+                                    </a>
+                                }
+                            </td>
+
+                            @* Botón nuevo SOLO para administradores *@
+                            @if (User.IsInRole("Administrador")
+                           || User.IsInRole("AdministradorMedico")
+                           || User.IsInRole("AdministradorPCivil")
+                           || User.IsInRole("AdministradorJuridico"))
+                            {
+                                <td class="text-center">
+                                    <form asp-action="ToggleMostrarEnPrincipal" asp-controller="Mantenedor" method="post" style="display:inline;">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="idContacto" value="@item.IdContacto" />
+                                        <input type="hidden" name="on" value="@(item.MostrarEnPrincipal ? "false" : "true")" />
+                                        <button type="submit" class="btn @(item.MostrarEnPrincipal ? "btn-success" : "btn-outline-secondary") btn-sm">
+                                            @(item.MostrarEnPrincipal ? "Publicado (ON)" : "Publicar (OFF)")
+                                        </button>
+                                    </form>
+                                </td>
+                            }
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

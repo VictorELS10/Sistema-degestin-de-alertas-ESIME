@@ -1,0 +1,710 @@
+﻿@{
+    ViewData["Title"] = "Página de inicio";
+}
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@ViewData["Title"]</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+        /* Contenedor que reemplaza el fondo */
+        .contenedor-img {
+            display: grid; /* permite superponer elementos */
+            width: calc(100% + 24px);
+            height: 100vh; /* ocupa toda la ventana, igual que antes */
+            overflow: hidden;
+            margin-left: -12px;
+            margin-right: -12px;
+            margin-top: 1.4cm;
+            position: relative; /* 🔥 agregado para el overlay */
+        }
+          
+        
+        /* 🔥 Overlay oscuro SOLO sobre la imagen dentro del contenedor */
+            .contenedor-img::before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                background: rgba(0,0,0,0.7); /* negro semitransparente */
+                z-index: 1; /* encima de la imagen */
+            }
+
+            /* Imagen al fondo */
+            .contenedor-img .imagen-fondo {
+                position: relative;
+                z-index: 0;
+            }
+
+            /* Todo el contenido (recuadros, etc.) por encima del overlay */
+            .contenedor-img > *:not(.imagen-fondo) {
+                position: relative;
+                z-index: 2;
+            }
+
+            /*hasta aqui termina el overlay*/
+
+
+
+
+
+
+
+
+
+
+
+        .imagen-fondo {
+            width: 100%;
+            height: 80%;
+            object-fit: cover;
+            grid-area: 1 / 1 / 2 / 2; /* ocupa toda la celda del grid */
+            display: block;
+        }
+
+
+
+        /* Contenedor que ajusta el ancho igual que la imagen anterior es el contenedor de la barra gris de logos */
+        .contenedor-recuadro {
+            width: calc(100% + 24px); /* ancho total, rebosa 12px a cada lado */
+            margin-left: -12px; /* mueve el contenedor hacia la izquierda */
+            margin-right: -12px; /* mueve el contenedor hacia la derecha */
+            position: relative; /* para poder posicionar el recuadro dentro */
+        }
+
+        /* Recuadro gris ahora dentro del contenedor */
+        .recuadro-gris {
+            position: relative; /* se posiciona dentro del contenedor */
+            top: 55px; /* distancia desde el borde superior */
+            width: 100%; /* ocupa todo el contenedor */
+            height: 2cm;
+            background-color: #E8E8E8;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            z-index: 10;
+        }
+
+        /* --- Primer logo y texto --- */
+        .logo-recuadro {
+            max-height: 80%;
+            max-width: 90%;
+            position: relative;
+            left: 10px;
+        }
+
+        .texto-recuadro {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-left: 10px;
+        }
+
+            .texto-recuadro .nombre {
+                font-size: 1.1em;
+                font-weight: bold;
+            }
+
+            .texto-recuadro .lema {
+                font-size: 0.8em;
+                font-style: italic;
+            }
+
+        /* --- Segundo logo y texto --- */
+        .logo-recuadro2 {
+            max-height: 80%;
+            max-width: 90%;
+            position: relative;
+            left: 600px;
+        }
+
+        .texto-recuadro2 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            margin-left: 610px;
+        }
+
+            .texto-recuadro2 .nombre {
+                font-size: 1.1em;
+                font-weight: bold;
+            }
+
+            .texto-recuadro2 .lema {
+                font-size: 0.8em;
+                font-style: italic;
+            }
+
+
+
+
+
+
+
+
+
+        .recuadro-gris2 {
+            grid-area: 1 / 1 / 2 / 2;
+            display: flex;
+            flex-direction: column; /* contenido vertical */
+            align-items: flex-start;
+            justify-content: flex-start;
+            background-color: transparent; /* fondo transparente */
+            padding: 0; /* más espacio */
+            min-height: 15em; /* altura automática según contenido */
+            width: 1100px;
+            transform: translate(3.5cm, 3cm);
+            z-index: 2;
+            gap: 10px; /* espacio entre elementos */
+            border:none;
+            border-radius: 0;
+            overflow: hidden;
+
+        }
+
+            .recuadro-gris2 .welcome-message {
+                color: #FFFFFF;
+                font-family: Arial, sans-serif;
+                font-size: 1.3em;
+                line-height: 1.4em;
+                text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+            }
+
+                .recuadro-gris2 .welcome-message h2 {
+                    font-size: 2.2em;
+                    font-weight: bold;
+                    margin-bottom: 1em;
+                }
+
+                .recuadro-gris2 .welcome-message p {
+                    margin: 0.3em 0;
+                }
+
+
+
+
+
+
+
+            .btn-vino-grande {
+                position: relative; /* permite mover el botón con top y left */
+                top: -6cm; /* ajusta la posición vertical */
+                left: 4cm; /* ajusta la posición horizontal */
+
+                background-color: #6f0133;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                /* Tamaño y relleno más grande */
+                padding: 15px 45px; /* aproximadamente 4 veces más grande que el botón pequeño */
+                font-size: 16px; /* letra proporcionalmente más grande */
+
+                cursor: pointer;    
+                transition: background 0.3s ease;
+                z-index: 150;
+            }
+
+            .btn-vino-grande:hover {
+                background-color: #58b12b; /* tono más oscuro al pasar el mouse */
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .recuadro-superior {
+            position: relative; /* ahora se queda pegado a la pantalla */
+            top: 0; /* distancia desde la parte superior de la ventana */
+            left: 0; /* desde la izquierda de la ventana */
+            transform: translate(5.5cm, -3cm);
+            width: 28cm;
+            height: 12cm;
+            background-color: white;
+            z-index: 100;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); /* sombra suave */
+        }
+
+
+
+
+        .cuadro-hijo {
+            position: absolute; /* posición respecto al recuadro-superior */
+            width: 8cm;
+            height: 10cm;
+            background: linear-gradient(to bottom, rgba(111,1,51,0) 40%, rgba(111,1,51,1) 80%);
+            z-index: 55; /* siempre encima del recuadro padre */
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.6); /* sombra suave */
+        }
+
+        /* Transform específicos de cada cuadro */
+        .cuadro1 {
+            transform: translate(1cm, 1cm);
+        }
+
+        .cuadro1::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50%; /* parte superior donde va la imagen */
+            z-index: 56;
+            background-image: url('/images/poli.jpeg');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+                -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 100%);
+                -webkit-mask-repeat: no-repeat;
+                mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 20%, rgba(0,0,0,0) 100%);
+                mask-repeat: no-repeat;
+                mask-size: cover;
+        }
+
+
+        .cuadro2 {
+            transform: translate(10cm, 1cm);
+        }
+
+        .cuadro2::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            z-index: 56;
+            background-image: url('/images/civil.jpeg');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+                -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 100%);
+                -webkit-mask-repeat: no-repeat;
+                mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 20%, rgba(0,0,0,0) 100%);
+                mask-repeat: no-repeat;
+                mask-size: cover;
+        }
+
+
+        .cuadro3 {
+            transform: translate(19cm, 1cm);
+        }
+
+        .cuadro3::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 50%;
+            z-index: 56;
+            background-image: url('/images/medica.jpeg');
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+                /* 👇 Aquí está la magia */
+                -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 30%, rgba(0,0,0,0) 100%);
+                -webkit-mask-repeat: no-repeat;
+                mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 20%, rgba(0,0,0,0) 100%);
+                mask-repeat: no-repeat;
+                mask-size: cover;
+        }
+
+
+
+        .texto-hijo {
+            position: absolute; /* Para poder moverlo dentro del cuadro */
+            left: 10px; /* separarlo del borde izquierdo */
+            top: 20px; /* posición desde arriba */
+            color: white; /* color del texto */
+            font-size: 18px; /* tamaño de fuente */
+            font-family: Arial, sans-serif;
+            z-index: 60; /* encima del fondo */
+        }
+
+        /* Si quieres mover cada texto de forma diferente */
+        .texto1 {
+            top: 220px;
+        }
+
+        .texto2 {
+            top: 220px;
+        }
+
+        .texto3 {
+            top: 220px;
+        }
+
+
+ 
+        .texto-hijo {
+            font-size: 22px; /* 🔹 un poco más grande */
+            font-family: 'Comic Sans MS', serif; /* 🔹 otro tipo de letra elegante */
+            color: #fff; /* blanco */
+            font-weight: bold; /* 🔹 más negritas */
+        }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .recuadro-intermedio {  
+            position: relative; /* posición relativa */
+            transform: translate(3cm, -1cm); /* puedes modificar la posición con translate */
+            width: 34cm;
+            height: 9.6cm; /* alto inicial */
+            background-color: #E8E8E8; /* color beige */
+            z-index: 101; /* por encima de los demás elementos */
+        }
+
+        .detalles {
+            position: relative; /* posición relativa */
+            transform: translate(0, 0); /* puedes modificar la posición con translate */
+            width: .5cm;
+            height: 4cm; /* alto inicial */
+            background-color: #6F0133; /* color beige */
+            z-index: 102; /* por encima de los demás elementos */
+        }
+
+        .mi-imagen {
+            width: 50%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: -4cm; /* distancia desde el borde superior */
+            left: 17cm; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+        }
+
+        .texto-intermedio {
+            position: absolute; /* para moverlo dentro del recuadro */
+            top: .5cm;
+            left: 2cm;
+            width: 11cm; /* ancho del recuadro del texto */
+            height: 9cm; /* alto del recuadro del texto */
+
+            font-size: 20px;
+            font-family: Arial, sans-serif;
+            color: black;
+            background: none; /* sin fondo */
+            border: none; /* borde para ver límites */
+            padding: 5px; /* espacio interno */
+            overflow: auto; /* agrega scroll si el texto es más grande que el recuadro */
+        }
+
+        .btn-vino {
+            position: relative; /* permite mover el botón con top y left */
+            top: -1cm; /* ajusta la posición vertical */
+            left: -8cm; /* ajusta la posición horizontal */
+            background-color: #6f0133;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 8px 16px;
+            font-size: 14px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+            .btn-vino:hover {
+                background-color: #58b12b; /* tono más oscuro al pasar el mouse */
+            }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .recuadro-footer {
+            position: relative; /* posición relativa */
+            transform: translate(0,0); /* puedes modificar la posición con translate */
+            width: calc(100% + 24px);
+            height: 10cm; /* alto inicial */
+            background-color: #6F0133; /* color beige */
+            z-index: 105; /* por encima de los demás elementos */
+            left: -12px;
+        }
+
+        .barra-lateral {
+            position: relative; /* posición relativa */
+            width: calc(100% + 24px); /* ancho de la barra */
+            height: 50px; /* alto de la barra */
+            background-image: url('/images/marco.png'); /* tu imagen pequeña */
+            background-repeat: repeat-x; /* repite la imagen horizontalmente */
+            background-position: top left; /* posición inicial */
+            left: -12px;
+        }
+
+        .texto-footer {
+            position: absolute; /* para moverlo dentro del recuadro */
+            top: 2cm;
+            left: 14cm;
+            width: 15cm; /* ancho del recuadro del texto */
+            height: 9cm; /* alto del recuadro del texto */
+
+            font-size: 15px;
+            font-family: Arial, sans-serif;
+            color: white;
+            background: none; /* sin fondo */
+            border: none; /* borde para ver límites */
+            padding: 5px; /* espacio interno */
+            overflow: auto; /* agrega scroll si el texto es más grande que el recuadro */
+        }
+
+        .mi-imagenfooter {
+            width: 10%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 3cm; /* distancia desde el borde superior */
+            left: 30cm; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+        }
+
+
+        .mi-imagenfooterlogo {
+
+            width: 10%; /* ancho de la imagen respecto al recuadro */
+            height: auto; /* mantiene la proporción */
+            position: relative; /* permite usar top, left */
+            top: 3cm; /*    distancia desde el borde superior */
+            left: 4cm; /* distancia desde el borde izquierdo */
+            object-fit: cover; /* recorta la imagen si es necesario */
+        }
+
+
+
+        /* === BOTONES IGUALES A LA VISTA MÓVIL === */
+
+        /* Botón principal (igual que .btn-vino) */
+        .btn-vino {
+            position: relative; /* permite mover el botón con top y left */
+            top: -6cm; /* ajusta la posición vertical */
+            left: 5cm; /* ajusta la posición horizontal */
+            background-color: #6f0133;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 12px 24px;
+            font-size: 18px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 50;
+        }
+
+            .btn-vino:hover {
+                background-color: #58b12b; /* tono más oscuro al pasar el mouse */
+            }
+
+        /* Botón intermedio (igual que .btn-vino-intermedio) */
+        .btn-vino-intermedio {
+            position: absolute;
+            bottom: 57px; /* separa el botón del borde inferior */
+            left: 33%;
+            transform: translateX(-50%);
+            background-color: #6f0133; /* vino */
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 8px 16px;
+            font-size: 15px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            z-index: 20;
+        }
+
+            .btn-vino-intermedio:hover {
+                background-color: #58012a; /* tono más oscuro al pasar el mouse */
+            }
+
+        .recuadro-footer {
+            position: relative; /* relativo dentro del contenedor principal */
+            width: 105%;
+            background-color: #6f0133;
+            color: white;
+            padding: 20px 40px; /* ajustable */
+            box-sizing: border-box;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-texto {
+            max-width: 70%;
+            font-size: 14px;
+            line-height: 1.4em;
+            margin-left: 20px;
+            font-size: 18px;
+        }
+
+        .footer-elementos {
+            display: flex;
+            gap: 20px; /* espacio entre los logos */
+        }
+
+        .footer-logo-social, .footer-logo-esime {
+            width: auto;
+            height: 150px;
+            position: relative;
+            left: -250px; /* mueve cada logo hacia la izquierda */
+        
+
+
+        }
+
+    </style>
+</head>
+<body>
+
+
+
+    <!-- Contenedor que envuelve el recuadro gris1-->
+    <div class="contenedor-recuadro">
+        <div class="recuadro-gris">
+            <!-- Primer logo y texto -->
+            <img src="/images/ipnlogo.png" alt="Logo ESIME" class="logo-recuadro">
+            <div class="texto-recuadro">
+                <span class="nombre">Instituto Politécnico Nacional</span>
+                <span class="lema">La técnica al servicio de la patria</span>
+            </div>
+
+            <!-- Segundo logo y texto -->
+            <img src="/images/esimelogo.png" alt="Logo ESI" class="logo-recuadro2">
+            <div class="texto-recuadro2">
+                <span class="nombre">Escuela Superior de Ingeniería</span>
+                <span class="lema">Mecánica y Eléctrica</span>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Contenedor de la imagen y el segundo recuadro gris -->
+    <div class="contenedor-img">
+        <img src="/images/esimez.jpg" alt="Fondo ESIME" class="imagen-fondo">
+     
+        
+               <!-- Segundo recuadro gris -->
+       
+               
+               
+               <div class="recuadro-gris2">
+            <div class="welcome-message">
+                <h2>Bienvenido al Sistema de Gestión de Alertas de EZIME Zacatenco.</h2>
+                <p>Este sistema te permite reportar posibles situaciones de riesgo en las áreas médica, jurídica o de protección civil.</p>
+                <p>Aquí podrás visualizar cualquier situación hecha por la comunidad en el apartado principal.</p>
+                <p>Selecciona el área correspondiente y registra tu alerta de forma rápida y sencilla.</p>
+                <p>Gracias por contribuir a un entorno más seguro para todos.</p>
+            </div>
+        </div>
+
+
+
+        @* 
+        <!-- Nuevo recuadro 3 -->
+        <div class="recuadro-gris3">
+            <span>Recuadro Gris 3</span>
+        </div> *@
+
+     
+  
+
+
+    </div>
+    <!-- Botón tipo "Ver Publicaciones" -->
+    <button class="btn-vino" onclick="window.location.href='/Home/Principal'">
+        Ver Publicaciones >>
+    </button>
+
+
+    <div class="recuadro-superior">
+        <!-- Cuadro hijo 1 -->
+        <div class="cuadro-hijo cuadro1">
+            <span class="texto-hijo texto1">Área Jurídica: Gestiona situaciones que impliquen conflictos legales o violaciones de derechos.</span>
+        </div>
+
+        <!-- Cuadro hijo 2 -->
+        <div class="cuadro-hijo cuadro2">
+            <span class="texto-hijo texto2">Protección Civil: Responde ante emergencias, desastres naturales o riesgos en instalaciones.</span>
+        </div>
+
+        <!-- Cuadro hijo 3 -->
+        <div class="cuadro-hijo cuadro3">
+            <span class="texto-hijo texto3">Área Médica: Atiende y reporta riesgos relacionados con la salud física o mental.</span>
+        </div>
+    </div>
+
+
+    <div class="recuadro-intermedio">
+        <!-- Aquí puedes agregar contenido interno, texto, imágenes, etc. -->
+  
+        <div class=" detalles"></div>
+        <img src="/images/prueba22.png" alt="Descripción" class="mi-imagen">
+        <span class="texto-intermedio">En la comunidad de ESIME Zacatenco pueden presentarse diversas situaciones en las que no siempre es fácil identificar si se trata de un riesgo. Por ello, te invitamos a revisar nuestro apartado de Entrenamiento y Asesoría, donde encontrarás información útil que te ayudará a estar más capacitado y orientado al momento de subir una alerta.</span>
+       
+        <!-- Botón tipo "Haz click aquí" -->
+        <button class="btn-vino-intermedio" onclick="window.location.href='@Url.Action("Privacy", "Home")'">
+            Haz click aquí
+        </button>
+    </div>
+
+    <div class="recuadro-footer">
+        <div class="footer-texto">
+            Sistema de Gestión de Alertas - ESIME Zacatenco <br>
+            Escuela Superior de Ingeniería Mecánica y Eléctrica - Zacatenco <br>
+            Instituto Politécnico Nacional <br>
+            Este sistema permite reportar y gestionar riesgos en las áreas de seguridad física, protección civil, salud médica y apoyo jurídico. <br>
+            
+            &copy; 2025 Instituto Politécnico Nacional. Todos los derechos reservados.
+        </div>
+
+        <div class="footer-elementos">
+          
+            <img src="/images/esimelogo.png" alt="Logo ESIME" class="footer-logo-esime">
+        </div>
+    </div>
+
+    <div class="barra-lateral"></div>
+
+  
+
+ 
+</body>
+</html>

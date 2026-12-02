@@ -1,0 +1,369 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\obj\\Release\\net6.0\\scopedcss\\projectbundle\\CRUDCORE.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CRUDCORE.irblqmkvo1.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000004176.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000004176.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000048698.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000048698.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000049722.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000049722.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000049886.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000049886.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000049894.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000049894.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000049924.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000049924.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000050055.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000050055.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\imagenes\\almacenamiento\\1000050099.jpg",
+      "PackagePath": "staticwebassets\\imagenes\\almacenamiento\\1000050099.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\areasmoviles.png",
+      "PackagePath": "staticwebassets\\images\\areasmoviles.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\civil.jpeg",
+      "PackagePath": "staticwebassets\\images\\civil.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\esimelogo.png",
+      "PackagePath": "staticwebassets\\images\\esimelogo.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\esimez.jpg",
+      "PackagePath": "staticwebassets\\images\\esimez.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\footermovil.jpg",
+      "PackagePath": "staticwebassets\\images\\footermovil.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\intermovil1.jpg",
+      "PackagePath": "staticwebassets\\images\\intermovil1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\intermovil2.jpg",
+      "PackagePath": "staticwebassets\\images\\intermovil2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\ipnlogo.png",
+      "PackagePath": "staticwebassets\\images\\ipnlogo.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\marco.png",
+      "PackagePath": "staticwebassets\\images\\marco.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\medica.jpeg",
+      "PackagePath": "staticwebassets\\images\\medica.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\movilesime.jpg",
+      "PackagePath": "staticwebassets\\images\\movilesime.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\poli.jpeg",
+      "PackagePath": "staticwebassets\\images\\poli.jpeg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\prueba.png",
+      "PackagePath": "staticwebassets\\images\\prueba.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\prueba2.jpg",
+      "PackagePath": "staticwebassets\\images\\prueba2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\prueba22.png",
+      "PackagePath": "staticwebassets\\images\\prueba22.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\images\\siguenos.png",
+      "PackagePath": "staticwebassets\\images\\siguenos.png"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\js\\SubirImagen.js",
+      "PackagePath": "staticwebassets\\js\\SubirImagen.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\victo\\OneDrive\\Documentos\\Lenguajes de Programacion\\13.2 Proyecto Super admin\\CRUDCORE\\CRUDCORE\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.CRUDCORE.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.CRUDCORE.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.build.CRUDCORE.props",
+      "PackagePath": "build\\CRUDCORE.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildMultiTargeting.CRUDCORE.props",
+      "PackagePath": "buildMultiTargeting\\CRUDCORE.props"
+    },
+    {
+      "Id": "obj\\Release\\net6.0\\staticwebassets\\msbuild.buildTransitive.CRUDCORE.props",
+      "PackagePath": "buildTransitive\\CRUDCORE.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

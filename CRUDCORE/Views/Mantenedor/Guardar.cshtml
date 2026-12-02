@@ -1,0 +1,84 @@
+﻿@model ContactoModel
+@{
+    ViewData["Title"] = "Guardar";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="card">
+    <div class="card-header">
+        Crear Alerta
+    </div>
+    <div class="card-body">
+
+
+        <form asp-action="Guardar" asp-controller="Mantenedor" method="post">
+            <div class="mb-3">
+                <label class="form-label">Nombre</label>
+                <input asp-for="Nombre" type="text" class="form-control">
+                <span asp-validation-for="Nombre" class="text-danger"></span>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Área</label>
+                <select asp-for="Telefono" class="form-control" required>
+                    <option value="">--Seleccione un área--</option>
+                    <option value="jurídico">Jurídico</option>
+                    <option value="médico">Médico</option>
+                    <option value="protección civil">Protección Civil</option>
+                </select>
+                <span asp-validation-for="Telefono" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Correo</label>
+                <input asp-for="Correo" type="text" class="form-control">
+                <span asp-validation-for="Correo" class="text-danger"></span>
+            </div>
+
+            <!-- NUEVOS CAMPOS -->
+            <div class="mb-3">
+                <label class="form-label">Título del Incidente</label>
+                <input asp-for="TituloIncidente" type="text" class="form-control">
+                <span asp-validation-for="TituloIncidente" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Descripción</label>
+                <textarea asp-for="Descripcion" class="form-control"></textarea>
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Lugar</label>
+                <input asp-for="Lugar" type="text" class="form-control">
+                <span asp-validation-for="Lugar" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Fecha</label>
+                <input asp-for="Fecha" type="datetime-local" class="form-control">
+                <span asp-validation-for="Fecha" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Evidencia (nombre de la imagen)</label>
+                <input type="text" id="Evidencia" name="Evidencia" class="form-control" required>
+                <button type="button" class="btn btn-secondary mt-2"
+                        onclick="document.getElementById('archivoInput').click();">
+                    Seleccionar archivo
+                </button>
+                <input type="file" id="archivoInput" style="display:none;" accept="image/*" onchange="subirArchivo(this)">
+            </div>
+
+            <!-- ✅ SOLO UN BOTÓN DE GUARDAR -->
+            <button type="submit" class="btn btn-primary">Guardar</button>
+            <a asp-action="Listar" asp-controller="Mantenedor" class="btn btn-warning">Volver a la lista</a>
+        </form>
+
+
+
+    </div>
+</div>
+
+@section Scripts {
+    <script src="~/js/subirImagen.js"></script>
+}

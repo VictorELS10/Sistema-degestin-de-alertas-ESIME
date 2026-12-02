@@ -1,0 +1,377 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía de Usuario - Sistema de Alertas</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #6F0133;
+            color: #fff;
+            padding: 5% 3%;
+            text-align: center;
+        }
+
+            header h1 {
+                margin: 0;
+                font-size: 2em;
+            }
+
+        main {
+            flex: 1;
+        }
+
+        section {
+            padding: 8% 3%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center; /* todos los textos centrados */
+        }
+
+        .section-white {
+            background-color: #fff;
+            color: #6F0133;
+            text-align: center;
+        }
+
+        .section-vino {
+            background-color: #6F0133;
+            color: #fff;
+            text-align: center;
+        }
+
+        h2 {
+            font-size: 2em;
+            margin-bottom: 2%;
+        }
+
+        p {
+            max-width: 85%;
+            font-size: 1.2em;
+        }
+
+        .icon {
+            font-size: 6vw;
+            margin-bottom: 2%;
+        }
+
+        ul {
+            list-style: disc;
+            padding: 0;
+            margin-left: 0;
+            text-align: center; /* lista centrada */
+        }
+
+            ul li {
+                margin: 0.7% 0;
+                font-size: 1.2em;
+            }
+
+        .alert-category {
+            display: flex;
+            gap: 3%;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-top: 3%;
+        }
+
+        .alert-card {
+            background-color: rgba(255,255,255,0.1);
+            padding: 3%;
+            border-radius: 1%;
+            width: 28%;
+            min-width: 180px;
+            text-align: center;
+        }
+
+            .alert-card i {
+                font-size: 5vw;
+                margin-bottom: 1.5%;
+            }
+
+        .procedure-vertical {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .procedure-row {
+            display: flex;
+            align-items: center;
+            justify-content: center; /* centrado horizontal */
+            flex-direction: column; /* ícono arriba, texto debajo */
+            background-color: rgba(255,255,255,0.2);
+            padding: 15px;
+            border-radius: 10px;
+            color: #fff;
+            text-align: center;
+        }
+
+            .procedure-row i {
+                font-size: 5em;
+                margin-bottom: 10px;
+            }
+
+        .step-text h3 {
+            margin: 0;
+            font-size: 1.3em;
+        }
+
+        .step-text p {
+            margin: 5px 0 0 0;
+            font-size: 1em;
+            max-width: 600px;
+            word-wrap: break-word;
+        }
+
+        /* Contenedores finales de casos sensibles */
+        .case-box {
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 25px;
+            max-width: 90%;
+            text-align: center;
+        }
+
+        .case-box-vino {
+            background-color: #6F0133;
+            color: white;
+        }
+
+        .case-box-white {
+            background-color: #fff;
+            color: #6F0133;
+            border: 2px solid #6F0133;
+        }
+
+        .case-box ul {
+            margin: 10px 0 0 0;
+            padding: 0;
+            list-style: disc;
+        }
+
+            .case-box ul li {
+                margin: 5px 0;
+            }
+
+        .case-box p {
+            font-size: 0.95em;
+            margin-top: 10px;
+        }
+
+        .case-box h4 {
+            margin: 0 0 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Guía de Usuario - Sistema de Alertas</h1>
+            <hr style="border: 0; height: 5px; background-color: #fff; width: 100%; margin-top: 1%; margin-bottom: 0;">
+        </header>
+
+        <main>
+            <!-- Sección : Introducción -->
+            <section class="section-vino">
+                <i class="fas fa-lightbulb icon"></i>
+                <h2> Introducción</h2>
+                <p>Según la Organización Mundial de la Salud (OMS), el riesgo se define como la probabilidad de que ocurra un evento que pueda causar daño a las personas o a la comunidad. Una situación de riesgo es cualquier circunstancia que pueda generar daño o peligro. Una alerta es la notificación temprana de un posible evento de riesgo. Es importante prevenirlas para proteger a los miembros de la comunidad y minimizar daños.</p>
+            </section>
+
+            <!-- Sección 2: Identificar la alerta -->
+            <section class="section-white">
+                <i class="fas fa-search icon"></i>
+                <h2> Identificar la Alerta</h2>
+                <p>El miembro de la comunidad debe reconocer el tipo de alerta que desea reportar. Las alertas pueden clasificarse en:</p>
+                <div class="alert-category">
+                    <div class="alert-card">
+                        <i class="fas fa-gavel"></i>
+                        <h3>Jurídica</h3>
+                        <p style="margin-left: 7%;">Robo, asalto, extorsión, agresión, etc.</p>
+
+                    </div>
+                    <div class="alert-card">
+                        <i class="fas fa-heartbeat"></i>
+                        <h3>Médica</h3>
+                        <p style="margin-left: 7%;">Persona enferma, accidente, necesidad de ayuda médica, etc.</p>
+                    </div>
+                    <div class="alert-card">
+                        <i class="fas fa-fire-extinguisher"></i>
+                        <h3>Civil</h3>
+                        <p style="margin-left: 7%;">Fuga de gas, incendio, estructura dañada, etc.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 3: Flujo del sistema -->
+            <section class="section-vino">
+                <i class="fas fa-check-circle icon"></i>
+                <h2> Flujo del Sistema </h2>
+                <p>Una vez que el usuario ha identificado la situación de riesgo, el procedimiento a seguir es el siguiente:</p>
+
+                <div class="procedure-vertical">
+                    <div class="procedure-row">
+                        <i class="fas fa-folder-open"></i>
+                        <div class="step-text">
+                            <h3>Mis Reportes</h3>
+                            <p>Dirigirse al apartado "Mis Reportes".</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-plus-circle"></i>
+                        <div class="step-text">
+                            <h3>Crear Nuevo</h3>
+                            <p>Crear un nuevo reporte de alerta.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-edit"></i>
+                        <div class="step-text">
+                            <h3>Llenar Campos</h3>
+                            <p>Completar la información requerida de la alerta.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-file-upload"></i>
+                        <div class="step-text">
+                            <h3>Subir Evidencia</h3>
+                            <p>Adjuntar el archivo que respalde el reporte.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-save"></i>
+                        <div class="step-text">
+                            <h3>Guardar</h3>
+                            <p>Enviar el reporte al sistema.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-bell"></i>
+                        <div class="step-text">
+                            <h3>Notificación</h3>
+                            <p>Se notifica al administrador y al remitente.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-check-circle"></i>
+                        <div class="step-text">
+                            <h3>Validación</h3>
+                            <p>El reporte queda validado con éxito.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-users"></i>
+                        <div class="step-text">
+                            <h3>Notificación General</h3>
+                            <p>Todos los usuarios reciben la alerta.</p>
+                        </div>
+                    </div>
+                    <div class="procedure-row">
+                        <i class="fas fa-eye"></i>
+                        <div class="step-text">
+                            <h3>Visualización</h3>
+                            <p>Los usuarios registrados pueden visualizar el reporte validado en la sección de "Publicaciones"".</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Sección 4: Mensajes especiales -->
+            <section class="section-white">
+                <i class="fas fa-user-check icon"></i>
+                <h2> Mensajes Especiales</h2>
+                <div style="height: 20px;"></div>
+
+                <p> En el presente sistema de gestión de alertas se reconoce que existen determinados tipos de incidentes cuya naturaleza sensible requiere un tratamiento reservado y confidencial. Dichos casos pueden ser comunicados de forma discreta y confidencial, si así lo desea el usuario. Estos casos pueden incluir, entre otros, acoso, amenazas, cualquier tipo de violencia, o alguna otra situación que el usuario quiera comunicar solo con el área correspondiente.</p>
+                <div class="procedure-row">
+                    <i class="fas fa-envelope" style="font-size:6em; color:#6F0133;"></i>
+                </div>
+
+                <!-- Inicio contenido agregado -->
+                <div style="margin-top: 10px; max-width: 100%; text-align: center;">
+           
+                    <div style="width: 100%; margin: 0 auto; text-align: center; padding: 0;">
+                            <p style="font-size:1.2em; margin-left:8%; text-align:center;">
+                            Para casos especiales o situaciones que requieran comunicación directa con un administrador de área, el sistema permite enviar un correo privado. Esto con el fin de que los usuarios comuniquen su situación de manera confidencial a la área correspondiente, sin que la información se publique.
+                            </p>
+
+                      
+                        <p style="font-size:1.2em; margin-left:8%; text-align:center;">
+                            De esta forma, se promueve la atención oportuna de situaciones delicadas sin exponer datos personales o comprometer la seguridad de los miembros de la comunidad.
+
+
+
+                            <!-- Sección: Casos a Evitar -->
+                            <section class="section-white">
+                                <i class="fas fa-exclamation-triangle icon" style="color:#6F0133; font-size:8em;"></i>
+                                <h2>Casos a Evitar</h2>
+                                <p style="font-size:1.2em; text-align:center;">
+                                    Por motivos de seguridad, protección de datos personales y conforme a lo dispuesto en la
+                                    <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</strong>,
+                                    así como las políticas de privacidad del <strong>Instituto Politécnico Nacional</strong>, hay casos que son delicados y que se recomienda no publicar o subir al sistema, ya que estos casos pueden involucrar temas legales, riesgos a la seguridad de las personas o información sensible que no debe hacerse pública.
+                                </p>
+                            </section>
+
+
+                       
+                       
+                    </div>
+
+                    <div style="margin-top:40px; text-align:center;">
+                        <h3 style="color:#6F0133; text-align:center;">Tipos de Casos</h3>
+
+                        <div style="background-color:#fff; color:#6F0133; border:2px solid #6F0133; padding:20px; border-radius:10px; margin-bottom:25px; text-align:center;">
+                            <h4><i class="fas fa-exclamation-triangle"></i>  Situaciones Consideradas Delicadas</h4>
+                            <ul style="list-style:disc; font-size:1.05em; display:inline-block; text-align:left;">
+                                <li>Casos extremadamente sensibles que puedan poner en riesgo la vida o integridad de la comunidad.</li>
+                                <li>Situaciones ligadas a grupos delictivos o narcotráfico.</li>
+                                <li>Casos en los que no se tenga certeza sobre la situación reportada.</li>
+                                <li>Cualquier situación ajena a los fines destinados del sistema y las áreas involucradas (médica, jurídica, protección civil).</li>
+                                <li>Difusión de material íntimo sin consentimiento.</li>
+                                <li>Temas relacionados con decesos que no aporten algún beneficio a la comunidad.</li>
+
+                            </ul>
+                            <p style="font-size:0.95em; margin-top:10px;">
+                                <em>Constituyen datos personales sensibles conforme a la LFPDPPP.</em>
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+                <!-- Fin contenido agregado -->
+            </section>
+
+        </main>
+    </div>
+
+</body>
+</html>
